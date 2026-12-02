@@ -1,0 +1,42 @@
+[
+  {
+    "label": "Ready to submit",
+    "hint": "Meera, Elder Care Pension, every document and a fresh certificate",
+    "application": {
+      "schemeId": "elder-care-pension", "name": "Meera Nair", "nationalId": "100000000001",
+      "dateOfBirth": "1958-03-14", "annualIncome": 96000, "residencyYears": 30,
+      "documents": ["identity_proof", "age_proof", "income_certificate", "bank_passbook"],
+      "incomeCertificateIssuedOn": "2026-08-20"
+    }
+  },
+  {
+    "label": "Certificate expired",
+    "hint": "Lata, name typed differently, income certificate over a year old, no passbook",
+    "application": {
+      "schemeId": "elder-care-pension", "name": "Latha Deshmuk", "nationalId": "100000000005",
+      "dateOfBirth": "1960-09-09", "annualIncome": 88000, "residencyYears": 22,
+      "documents": ["identity_proof", "age_proof", "income_certificate"],
+      "incomeCertificateIssuedOn": "2025-06-02"
+    }
+  },
+  {
+    "label": "Income over the limit",
+    "hint": "Imran, Elder Care Pension, income above 150,000",
+    "application": {
+      "schemeId": "elder-care-pension", "name": "Imran Sheikh", "nationalId": "100000000004",
+      "dateOfBirth": "1951-01-30", "annualIncome": 410000, "residencyYears": 40,
+      "documents": ["identity_proof", "age_proof", "income_certificate", "bank_passbook"],
+      "incomeCertificateIssuedOn": "2026-09-10"
+    }
+  },
+  {
+    "label": "Missing documents",
+    "hint": "Rohan, Merit Scholarship, no marksheet or enrolment letter",
+    "application": {
+      "schemeId": "merit-scholarship", "name": "Rohan Das", "nationalId": "100000000002",
+      "dateOfBirth": "2003-07-21", "annualIncome": 180000, "residencyYears": 23,
+      "documents": ["identity_proof", "income_certificate"],
+      "incomeCertificateIssuedOn": "2026-10-01"
+    }
+  }
+]

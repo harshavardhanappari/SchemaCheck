@@ -1,0 +1,8 @@
+[
+  { "nationalId": "100000000001", "name": "Meera Nair", "dateOfBirth": "1958-03-14" },
+  { "nationalId": "100000000002", "name": "Rohan Das", "dateOfBirth": "2003-07-21" },
+  { "nationalId": "100000000003", "name": "Kavita Yadav", "dateOfBirth": "1985-11-02" },
+  { "nationalId": "100000000004", "name": "Imran Sheikh", "dateOfBirth": "1951-01-30" },
+  { "nationalId": "100000000005", "name": "Lata Deshmukh", "dateOfBirth": "1960-09-09" },
+  { "nationalId": "100000000006", "name": "Arjun Rao", "dateOfBirth": "1990-05-05" }
+]

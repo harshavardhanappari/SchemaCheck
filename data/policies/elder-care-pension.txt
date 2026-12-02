@@ -1,0 +1,8 @@
+# Elder Care Pension (fictional scheme, synthetic text)
+[ECP-1] Purpose. The Elder Care Pension gives a monthly payment to older residents with a low household income.
+[ECP-2] Age. An applicant must be at least 60 years old on the date of application. Applicants younger than 60 are not eligible.
+[ECP-3] Income. Annual household income must not exceed 150,000. Applicants above this income limit are not eligible.
+[ECP-4] Residency. An applicant must have lived in the scheme area for at least 5 years. A shorter residency period makes the applicant ineligible.
+[ECP-5] Documents. Every application needs four documents: an identity proof, an age proof, an income certificate and a bank passbook. An application with a missing document is returned and may be resubmitted once the document is added.
+[ECP-6] Income certificate validity. The income certificate must have been issued within the last 365 days. An expired income certificate must be replaced with a new one before submission.
+[ECP-7] Identity match. The name and date of birth on the application must match the identity record exactly. A mismatch must be corrected before the application is submitted.

@@ -1,0 +1,8 @@
+# Farm Input Subsidy (fictional scheme, synthetic text, validation)
+[FIS-1] Purpose. The Farm Input Subsidy lowers the cost of seed and fertiliser for small farming households.
+[FIS-2] Age. An applicant must be at least 18 years old on the date of application. Applicants younger than 18 are not eligible.
+[FIS-3] Income. Annual household income must not exceed 200,000. An income above this limit makes the applicant ineligible.
+[FIS-4] Residency. An applicant must have lived in the scheme area for at least 2 years. A shorter residency period makes the applicant ineligible.
+[FIS-5] Documents. Every application needs four documents: an identity proof, a land record, an income certificate and a bank passbook. An application with a missing document is returned and may be resubmitted once the document is added.
+[FIS-6] Income certificate validity. The income certificate must have been issued within the last 365 days. An expired income certificate must be replaced with a new one before submission.
+[FIS-7] Identity match. The name and date of birth on the application must match the identity record exactly. A mismatch must be corrected before the application is submitted.

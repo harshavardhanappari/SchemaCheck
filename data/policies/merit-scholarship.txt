@@ -1,0 +1,8 @@
+# Merit Scholarship (fictional scheme, synthetic text)
+[MSC-1] Purpose. The Merit Scholarship supports students from low-income families with a yearly tuition grant.
+[MSC-2] Age. A student must be between 17 and 25 years old, inclusive, on the date of application. A student younger than 17 or older than 25 is not eligible.
+[MSC-3] Income. Annual family income must not exceed 300,000. A family income above this limit makes the student ineligible.
+[MSC-4] Residency. The student must have lived in the scheme area for at least 3 years. A shorter residency period makes the student ineligible.
+[MSC-5] Documents. Every application needs four documents: an identity proof, an income certificate, a marksheet and an enrolment letter. An application with a missing document is returned and may be resubmitted once the document is added.
+[MSC-6] Income certificate validity. The income certificate must have been issued within the last 365 days. An expired income certificate must be replaced with a new one before submission.
+[MSC-7] Identity match. The name and date of birth on the application must match the identity record exactly. A mismatch must be corrected before the application is submitted.

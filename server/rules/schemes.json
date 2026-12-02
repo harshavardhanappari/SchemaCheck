@@ -1,0 +1,80 @@
+{
+  "documents": {
+    "identity_proof": "Identity proof",
+    "age_proof": "Age proof",
+    "income_certificate": "Income certificate",
+    "bank_passbook": "Bank passbook",
+    "marksheet": "Marksheet",
+    "enrolment_letter": "Enrolment letter",
+    "land_record": "Land record"
+  },
+  "incomeCertificateMaxAgeDays": 365,
+  "schemes": [
+    {
+      "id": "elder-care-pension",
+      "name": "Elder Care Pension",
+      "summary": "Monthly payment for residents aged 60 and over with a low household income.",
+      "minAge": 60,
+      "maxAge": null,
+      "maxIncome": 150000,
+      "minResidencyYears": 5,
+      "requiredDocuments": ["identity_proof", "age_proof", "income_certificate", "bank_passbook"],
+      "clauses": {
+        "AGE_BELOW_MIN": "ECP-2",
+        "AGE_ABOVE_MAX": "ECP-2",
+        "INCOME_ABOVE_LIMIT": "ECP-3",
+        "RESIDENCY_TOO_SHORT": "ECP-4",
+        "MISSING_DOC": "ECP-5",
+        "INCOME_CERT_EXPIRED": "ECP-6",
+        "INCOME_CERT_DATE_MISSING": "ECP-6",
+        "IDENTITY_NOT_FOUND": "ECP-7",
+        "NAME_MISMATCH": "ECP-7",
+        "DOB_MISMATCH": "ECP-7"
+      }
+    },
+    {
+      "id": "merit-scholarship",
+      "name": "Merit Scholarship",
+      "summary": "Yearly tuition grant for students aged 17 to 25 from low-income families.",
+      "minAge": 17,
+      "maxAge": 25,
+      "maxIncome": 300000,
+      "minResidencyYears": 3,
+      "requiredDocuments": ["identity_proof", "income_certificate", "marksheet", "enrolment_letter"],
+      "clauses": {
+        "AGE_BELOW_MIN": "MSC-2",
+        "AGE_ABOVE_MAX": "MSC-2",
+        "INCOME_ABOVE_LIMIT": "MSC-3",
+        "RESIDENCY_TOO_SHORT": "MSC-4",
+        "MISSING_DOC": "MSC-5",
+        "INCOME_CERT_EXPIRED": "MSC-6",
+        "INCOME_CERT_DATE_MISSING": "MSC-6",
+        "IDENTITY_NOT_FOUND": "MSC-7",
+        "NAME_MISMATCH": "MSC-7",
+        "DOB_MISMATCH": "MSC-7"
+      }
+    },
+    {
+      "id": "farm-input-subsidy",
+      "name": "Farm Input Subsidy",
+      "summary": "Lower-cost seed and fertiliser for small farming households.",
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": 200000,
+      "minResidencyYears": 2,
+      "requiredDocuments": ["identity_proof", "land_record", "income_certificate", "bank_passbook"],
+      "clauses": {
+        "AGE_BELOW_MIN": "FIS-2",
+        "AGE_ABOVE_MAX": "FIS-2",
+        "INCOME_ABOVE_LIMIT": "FIS-3",
+        "RESIDENCY_TOO_SHORT": "FIS-4",
+        "MISSING_DOC": "FIS-5",
+        "INCOME_CERT_EXPIRED": "FIS-6",
+        "INCOME_CERT_DATE_MISSING": "FIS-6",
+        "IDENTITY_NOT_FOUND": "FIS-7",
+        "NAME_MISMATCH": "FIS-7",
+        "DOB_MISMATCH": "FIS-7"
+      }
+    }
+  ]
+}

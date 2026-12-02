@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 260" width="860" height="260" font-family="system-ui, sans-serif" font-size="13">
+  <rect width="860" height="260" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#56645d"/></marker></defs>
+  <g fill="#ffffff" stroke="#c9d3ce" stroke-width="1.5">
+    <rect x="10" y="20" width="130" height="56" rx="10"/><rect x="190" y="20" width="130" height="56" rx="10"/>
+    <rect x="370" y="20" width="150" height="56" rx="10"/><rect x="570" y="20" width="150" height="56" rx="10"/>
+    <rect x="370" y="120" width="150" height="56" rx="10"/><rect x="190" y="120" width="130" height="56" rx="10"/>
+    <rect x="10" y="120" width="130" height="56" rx="10"/>
+  </g>
+  <rect x="570" y="120" width="150" height="56" rx="10" fill="none" stroke="#0b6b55" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <g fill="#15201b" text-anchor="middle">
+    <text x="75" y="53">React form</text><text x="255" y="53">Zod validation</text>
+    <text x="445" y="53">Rules engine</text><text x="645" y="53">Mock ID registry</text>
+    <text x="445" y="153">Policy retrieval</text><text x="645" y="153">Gemini (optional)</text>
+    <text x="255" y="153">Verify output</text><text x="75" y="153">MongoDB</text>
+  </g>
+  <g stroke="#56645d" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M140 48H188"/><path d="M320 48H368"/><path d="M520 48H568"/><path d="M445 76V118"/>
+    <path d="M520 148H568"/><path d="M570 162H322"/><path d="M190 148H142"/>
+  </g>
+  <text x="10" y="215" fill="#56645d" font-size="12">Solid boxes are deterministic. The dashed box is the only AI step, and its output is verified before use.</text>
+  <text x="10" y="235" fill="#56645d" font-size="12">The rules engine sets the verdict before the model is called. The model can only reword.</text>
+</svg>
